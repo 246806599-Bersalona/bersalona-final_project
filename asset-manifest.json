@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bersalona-final_project/static/css/main.feeee921.css",
+    "main.js": "/bersalona-final_project/static/js/main.9f7b5fd3.js",
+    "index.html": "/bersalona-final_project/index.html",
+    "main.feeee921.css.map": "/bersalona-final_project/static/css/main.feeee921.css.map",
+    "main.9f7b5fd3.js.map": "/bersalona-final_project/static/js/main.9f7b5fd3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.feeee921.css",
+    "static/js/main.9f7b5fd3.js"
+  ]
+}
